@@ -5,7 +5,7 @@ description: （快捷）符号编码方案
 # 特殊符号
 
 ::: info
-所有键道的符号编码都收录在键道的符号文件中。用户可根据自己的使用习惯随时对其进行修改或拓展（`C:\Users\%USERNAME%\AppData\Roaming\Rime\xkjd6.fuhao.dict.yaml`）
+所有键道的符号编码都收录在键道的符号文件中。用户可根据自己的使用习惯随时对其进行修改或拓展（`C:\Users\%USERNAME%\AppData\Roaming\Rime\keytao.symbol.dict.yaml`）
 :::
 
 ## 快捷符号
