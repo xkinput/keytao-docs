@@ -69,6 +69,7 @@ export default defineConfig({
           items: [
             { text: '概述', link: '/guide/master-xkjd/' },
             { text: '特殊编码', link: '/guide/master-xkjd/extra-code' },
+            { text: '词库编码规则', link: '/guide/master-xkjd/dict-types' },
             { text: '特殊符号', link: '/guide/master-xkjd/extra-symbols' },
             { text: '特殊功能', link: '/guide/master-xkjd/extra-functions' },
             { text: 'Lua 功能', link: '/guide/master-xkjd/lua-features' },
