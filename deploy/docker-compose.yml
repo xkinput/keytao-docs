@@ -1,0 +1,15 @@
+name: keytao-docs
+
+services:
+  keytao-docs:
+    image: ${KEYTAO_DOCS_IMAGE:-ghcr.io/xkinput/keytao-docs:latest}
+    container_name: keytao-docs
+    restart: unless-stopped
+    mem_limit: 64m
+    networks:
+      - edge-net
+
+networks:
+  edge-net:
+    name: ${EDGE_NETWORK_NAME:-keytao_keytao-net}
+    external: true

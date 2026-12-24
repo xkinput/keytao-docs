@@ -17,8 +17,8 @@ export default defineConfig({
       { text: '首页', link: '/' },
       { text: '指南', link: '/guide/' },
       { text: '获取键道', link: '/guide/get-xkjd/' },
-      { text: '在线练习', link: 'https://keytao.vercel.app/practice' },
-      { text: '键道加词', link: 'https://keytao.vercel.app/' }
+      { text: '在线练习', link: 'https://keytao.rea.ink/practice' },
+      { text: '键道加词', link: 'https://keytao.rea.ink/' }
     ],
 
     sidebar: {
@@ -105,6 +105,11 @@ export default defineConfig({
 
     lastUpdated: {
       text: '最后更新于'
+    },
+
+    footer: {
+      message: 'KeyTao 星空键道 · 开源免费',
+      copyright: '<a href="https://beian.miit.gov.cn/" target="_blank" rel="noopener noreferrer">陕ICP备2026039785号-1</a>'
     }
   }
 })

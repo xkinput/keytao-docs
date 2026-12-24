@@ -1,12 +1,31 @@
 {
-    "buildCommand": "pnpm docs:build",
-    "outputDirectory": ".vitepress/dist",
-    "installCommand": "pnpm install",
-    "framework": null,
-    "rewrites": [
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "framework": null,
+  "installCommand": "true",
+  "buildCommand": "mkdir -p .vercel-redirect-out && echo 'Moved permanently to https://keytao-docs.rea.ink' > .vercel-redirect-out/moved.txt",
+  "outputDirectory": ".vercel-redirect-out",
+  "redirects": [
+    {
+      "source": "/",
+      "missing": [
         {
-            "source": "/(.*)",
-            "destination": "/index.html"
+          "type": "host",
+          "value": "keytao-docs\\.rea\\.ink"
         }
-    ]
+      ],
+      "destination": "https://keytao-docs.rea.ink/",
+      "permanent": true
+    },
+    {
+      "source": "/:path+",
+      "missing": [
+        {
+          "type": "host",
+          "value": "keytao-docs\\.rea\\.ink"
+        }
+      ],
+      "destination": "https://keytao-docs.rea.ink/:path+",
+      "permanent": true
+    }
+  ]
 }

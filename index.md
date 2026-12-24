@@ -14,7 +14,7 @@ hero:
       link: /guide/get-xkjd/
     - theme: alt
       text: 在线试用
-      link: https://keytao.vercel.app/practice
+      link: https://keytao.rea.ink/practice
     - theme: alt
       text: 了解键道
       link: /guide/
