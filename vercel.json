@@ -6,25 +6,14 @@
   "outputDirectory": ".vercel-redirect-out",
   "redirects": [
     {
-      "source": "/",
+      "source": "/(.*)",
       "missing": [
         {
           "type": "host",
           "value": "keytao-docs\\.rea\\.ink"
         }
       ],
-      "destination": "https://keytao-docs.rea.ink/",
-      "permanent": true
-    },
-    {
-      "source": "/:path+",
-      "missing": [
-        {
-          "type": "host",
-          "value": "keytao-docs\\.rea\\.ink"
-        }
-      ],
-      "destination": "https://keytao-docs.rea.ink/:path+",
+      "destination": "https://keytao-docs.rea.ink/$1",
       "permanent": true
     }
   ]
